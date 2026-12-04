@@ -1,0 +1,21 @@
+
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Private datasets
+data/*.csv
+
+# Generated results
+results/*.csv
+
+# Environment variables
+.env
+
+# IDE files
+.vscode/
